@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Automate — AI-Powered E-Commerce Intelligence Platform</title>
+    <meta name="description" content="Nexus Automate is a unified AI platform for e-commerce — behavioral intelligence, predictive analytics, RAG pipelines, and workflow orchestration. Live in 30 days.">
+    <meta property="og:title" content="Nexus Automate — AI-Powered E-Commerce Intelligence Platform">
+    <meta property="og:description" content="The unified AI platform for e-commerce intelligence. Personalization, churn prevention, cart recovery, and workflow automation.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-inner">
+            <a href="#" class="nav-logo">
+                <div class="logo-mark">N</div>
+                <span>Nexus Automate</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">Platform</a>
+                <a href="#services" class="nav-link">Technology</a>
+                <a href="#case-study" class="nav-link">Case Study</a>
+                <a href="#roi" class="nav-link">ROI Calculator</a>
+                <a href="#pricing" class="nav-link">Plans</a>
+                <a href="#process" class="nav-link">How It Works</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </div>
+            <a href="#contact" class="nav-cta-btn">Request a Demo</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">Platform</a>
+        <a href="#services">Technology</a>
+        <a href="#case-study">Case Study</a>
+        <a href="#roi">ROI Calculator</a>
+        <a href="#pricing">Plans</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav-cta-btn" style="margin-top:20px">Request a Demo</a>
+    </div>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-layer">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-vignette"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag-row">
+                <span class="highlight-tag"><span class="tag-dot"></span>AI E-Commerce Intelligence Platform</span>
+            </div>
+            <h1 class="hero-title" data-splitting>
+                <span class="title-line"><span class="word">The</span> <span class="word">AI</span> <span class="word">Platform</span> <span class="word">That</span></span>
+                <span class="title-line"><span class="word gradient-text">Turns</span> <span class="word gradient-text">E-Commerce</span> <span class="word gradient-text">Data</span></span>
+                <span class="title-line"><span class="word">Into</span> <span class="word gradient-text">Revenue.</span></span>
+            </h1>
+            <p class="hero-body">
+                Nexus Automate is a unified AI platform — behavioral intelligence, predictive analytics, RAG pipelines, and workflow orchestration — purpose-built for e-commerce brands. Deploy on your infrastructure or ours. Live in 30 days.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Request a Demo <span class="btn-arrow">&rarr;</span></a>
+                <a href="#demo" class="btn-outline">See the Technology</a>
+            </div>
+        </div>
+        <div class="hero-separator">
+            <div class="sep-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== METRICS BAR ========== -->
+    <section class="metrics-bar" id="metrics">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value-wrap">
+                        <span class="metric-prefix">+</span><span class="metric-value" data-target="35">0</span><span class="metric-suffix">%</span>
+                    </div>
+                    <span class="metric-label">Revenue Uplift</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value-wrap">
+                        <span class="metric-value" data-target="3000">0</span><span class="metric-suffix">+</span>
+                    </div>
+                    <span class="metric-label">Dev Hours Saved</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value-wrap">
+                        <span class="metric-value" data-target="30">0</span><span class="metric-suffix">days</span>
+                    </div>
+                    <span class="metric-label">To Production</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <div class="metric-value-wrap">
+                        <span class="metric-value" data-target="7.8" data-decimals="1">0</span><span class="metric-suffix">x</span>
+                    </div>
+                    <span class="metric-label">Average ROI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TRUST LOGO BAR ========== -->
+    <section class="trust-bar">
+        <div class="container">
+            <p class="trust-label">Powered by industry-leading technology</p>
+            <div class="trust-logos">
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="32" height="32">
+                    <span>Python</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="32" height="32">
+                    <span>Docker</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32">
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="32" height="32">
+                    <span>Redis</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" width="32" height="32">
+                    <span>Neo4j</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" width="32" height="32">
+                    <span>Grafana</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="32" height="32">
+                    <span>FastAPI</span>
+                </div>
+                <div class="trust-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch" width="32" height="32">
+                    <span>Elasticsearch</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about-section" id="about">
+        <div class="gradient-edge gradient-top"></div>
+        <div class="gradient-edge gradient-bottom"></div>
+        <div class="container about-layout">
+            <div class="about-left">
+                <span class="dotted-tag">What is Nexus Automate?</span>
+                <h2 class="section-heading">
+                    One Platform. Complete E-Commerce Intelligence.
+                    <span class="blue-underline"></span>
+                </h2>
+                <div class="reveal-text-block">
+                    <p>Nexus Automate is a unified AI platform that combines behavioral intelligence, predictive analytics, RAG pipelines, workflow orchestration, and real-time personalization into a single system — purpose-built for e-commerce.</p>
+                    <p>Unlike point solutions that address one problem at a time, Nexus Automate's 7-tower machine learning ensemble creates a universal understanding of every customer, powering personalization, churn prevention, cart recovery, and dynamic pricing from one integrated architecture.</p>
+                </div>
+                <a href="#contact" class="btn-primary" style="margin-top:30px">Request a Demo <span class="btn-arrow">&rarr;</span></a>
+            </div>
+            <div class="about-right">
+                <div class="orbit-visual">
+                    <div class="orbit-ring orbit-ring-outer">
+                        <div class="orbit-node orbit-node-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="28"></div>
+                        <div class="orbit-node orbit-node-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="28"></div>
+                        <div class="orbit-node orbit-node-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="28"></div>
+                        <div class="orbit-node orbit-node-4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="28"></div>
+                    </div>
+                    <div class="orbit-ring orbit-ring-inner">
+                        <div class="orbit-node orbit-node-5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" width="28"></div>
+                        <div class="orbit-node orbit-node-6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" width="28"></div>
+                    </div>
+                    <div class="orbit-center">
+                        <div class="orbit-center-inner">N</div>
+                    </div>
+                    <div class="orbit-light-rays"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PAIN POINTS ========== -->
+    <section class="section pain-section" id="pain-points">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>The Challenge</span>
+                <h2 class="section-heading">The E-Commerce Intelligence Gap</h2>
+                <p class="section-sub">Most e-commerce brands capture a fraction of the value hidden in their customer data. Here's why.</p>
+            </div>
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#FF4D4D" stroke-width="1.5"/><path d="M12 8v4M12 16h.01" stroke="#FF4D4D" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Your Customer Data Is Underutilized</h3>
+                    <p>E-commerce platforms generate millions of behavioral signals daily. Most brands capture less than 5% of available personalization opportunities because their tools don't talk to each other.</p>
+                    <div class="pain-stat"><strong>95%</strong> of personalization signals go unused</div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="#FF4D4D" stroke-width="1.5"/><circle cx="9" cy="7" r="4" stroke="#FF4D4D" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="#FF4D4D" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Point Solutions Create Silos</h3>
+                    <p>Separate tools for recommendations, cart recovery, churn prediction, and customer support mean fragmented data, inconsistent experiences, and compounding integration costs.</p>
+                    <div class="pain-stat">Average brand uses <strong>6-8 disconnected</strong> AI tools</div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#FF4D4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>AI Personalization Shouldn't Require a Research Team</h3>
+                    <p>Building production-grade ML systems for e-commerce requires expertise in graph neural networks, contrastive learning, and real-time inference. Nexus Automate packages this into a deployable platform.</p>
+                    <div class="pain-stat">In-house ML teams cost <strong>&euro;500K+/year</strong> to build</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="section features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Capabilities</span>
+                <h2 class="section-heading">One System. Infinite Leverage.</h2>
+                <p class="section-sub">Everything from real-time behavioral AI to enterprise RAG pipelines — integrated into a single platform that compounds value across your entire operation.</p>
+            </div>
+            <div class="features-showcase">
+                <div class="feature-main-card">
+                    <div class="feature-main-visual">
+                        <div class="api-visual">
+                            <div class="api-line api-line-1"></div>
+                            <div class="api-line api-line-2"></div>
+                            <div class="api-line api-line-3"></div>
+                            <div class="api-dot api-dot-1"></div>
+                            <div class="api-dot api-dot-2"></div>
+                            <div class="api-dot api-dot-3"></div>
+                        </div>
+                    </div>
+                    <h3>Seamless API Integrations</h3>
+                    <p>Connect with any platform, CRM, or data source. Our automation pipelines integrate seamlessly with your existing tech stack.</p>
+                </div>
+                <div class="feature-side-cards">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h4>Trusted Authentication</h4>
+                        <p>Enterprise-grade security with SSO, OAuth, and encrypted data handling.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 12c0 1.2-4 6-9 6s-9-4.8-9-6c0-1.2 4-6 9-6s9 4.8 9 6z" stroke="#0080FF" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="#0080FF" stroke-width="1.5"/></svg>
+                        </div>
+                        <h4>Real-Time Monitoring</h4>
+                        <p>Live dashboards, performance metrics, and instant anomaly detection.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="#0080FF" stroke-width="1.5"/><path d="M8 12h8M12 8v8" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <h4>Scalable Infrastructure</h4>
+                        <p>Auto-scaling cloud infrastructure that grows with your demands.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Platform Modules</span>
+                <h2 class="section-heading">Every Capability. One Platform.</h2>
+                <p class="section-sub">Nexus Automate is a single unified AI platform — not a collection of separate tools. Every module below runs on one integrated, production-deployed system with shared data, shared models, and compounding intelligence.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="4" stroke="#0080FF" stroke-width="1.5"/><path d="M10 14l3 3 5-6" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>Workflow</span><span>Integration</span></div>
+                    <h3>Intelligent Workflow Automation</h3>
+                    <p>Automate tasks, reduce costs, and improve productivity with intelligent workflow orchestration.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="#0080FF" stroke-width="1.5"/><path d="M10 14c0-3 1.5-6 4-6s4 3 4 6-1.5 6-4 6-4-3-4-6z" stroke="#0080FF" stroke-width="1.5"/><path d="M4 14h20" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>NLP</span><span>Chat</span></div>
+                    <h3>Conversational AI Module</h3>
+                    <p>AI-powered conversational agents that handle customer inquiries, product discovery, and support 24/7.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M7 21l5-8 4 5 5-10" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="21" r="2" fill="#0080FF"/><circle cx="21" cy="8" r="2" fill="#0080FF"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>ML</span><span>Real-Time</span></div>
+                    <h3>Behavioral Intelligence</h3>
+                    <p>8 distributed AI agents analyze customer behavior in real-time — emotion tracking, funnel analysis, abandonment prediction, and personalized interventions in under 100ms.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 7h20M4 14h20M4 21h20" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="7" r="2" fill="#0080FF"/><circle cx="16" cy="14" r="2" fill="#0080FF"/><circle cx="12" cy="21" r="2" fill="#0080FF"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>Temporal</span><span>Orchestration</span></div>
+                    <h3>Workflow Orchestration</h3>
+                    <p>Durable, fault-tolerant workflows powered by Temporal — invoice lifecycle management, order fulfillment sagas, subscription dunning, and returns processing that run for days or weeks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4v4m0 12v4M4 14h4m12 0h4m-3.1-6.9l-2.8 2.8M9.9 18.1l-2.8 2.8m0-13.8l2.8 2.8m8.2 8.2l2.8 2.8" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>RAG</span><span>Search</span></div>
+                    <h3>Intelligent RAG Systems</h3>
+                    <p>13-technique Ultimate RAG system with HyDE, Multi-Query, GraphRAG, semantic caching, and vector search across PostgreSQL, Neo4j, and Qdrant for context-aware AI responses.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l8 4v8c0 5-8 8-8 8s-8-3-8-8V8l8-4z" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="service-tags-row"><span>Ops</span><span>Cloud</span></div>
+                    <h3>Cloud-Native Deployment</h3>
+                    <p>Deploy on managed infrastructure with built-in observability, auto-scaling, and GPU provisioning. Available as a fully hosted platform or deployed into your own cloud environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LIVE DEMO ========== -->
+    <section class="section demo-section" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Live Demo</span>
+                <h2 class="section-heading">See It In Action</h2>
+                <p class="section-sub">Watch how our AI agents process requests in real-time.</p>
+            </div>
+            <div class="demo-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="t-dot t-red"></span><span class="t-dot t-yellow"></span><span class="t-dot t-green"></span>
+                    </div>
+                    <span class="terminal-title">nexus-automate &mdash; ai-agent</span>
+                </div>
+                <div class="terminal-body" id="terminalBody">
+                    <!-- Lines injected by JS typing animation -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ML ARCHITECTURE / TECHNOLOGY ========== -->
+    <section class="section tech-section" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Under the Hood</span>
+                <h2 class="section-heading">Our ML Architecture</h2>
+                <p class="section-sub">Nexus Automate's core is a 7-tower heterogeneous machine learning ensemble (SENDRA V3) that creates universal user embeddings from behavioral, transactional, and interaction data.</p>
+            </div>
+            <div class="tech-towers-grid">
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Tower 1</span>
+                    <h4>Contrastive Transformer</h4>
+                    <p>768d, 6-layer, 12-head attention, ~2B parameters. Trained with NT-Xent contrastive loss, SIGReg isotropic Gaussian regularization, and DPP diversity optimization.</p>
+                </div>
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Tower 2</span>
+                    <h4>Generative Transformer</h4>
+                    <p>512d, 4-layer, autoregressive next-item prediction with periodic temporal encoding for session-aware recommendations.</p>
+                </div>
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Tower 3</span>
+                    <h4>Self-Supervised Transformer</h4>
+                    <p>512d, Barlow Twins redundancy reduction combined with masked language modeling for robust feature extraction.</p>
+                </div>
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Towers 4-6</span>
+                    <h4>GRU Autoencoders</h4>
+                    <p>Three variants with R&sup2;MAE random masking at different hidden dimensions (384/512/768) for ensemble diversity.</p>
+                </div>
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Tower 7</span>
+                    <h4>Graph Neural Network</h4>
+                    <p>3.6B parameters, processing 5.7M user nodes and 1.26M item nodes with degree-bias-aware edge dropout for unbiased representation learning.</p>
+                </div>
+                <div class="tech-tower-card">
+                    <span class="tech-tower-num">Stacker</span>
+                    <h4>Neural Stacker (PLE MoE)</h4>
+                    <p>Progressive Layered Extraction Mixture-of-Experts combining all tower outputs with multi-teacher distillation. 4140d input compressed to 2048d universal user embeddings.</p>
+                </div>
+            </div>
+            <div class="tech-footer-bar">
+                <div class="tech-footer-item">
+                    <strong>Post-Processing</strong>
+                    <span>DDC erasure, KoofU whitening, and adversarial nonlinear erasure for debiased, fair representations</span>
+                </div>
+                <div class="tech-footer-sep"></div>
+                <div class="tech-footer-item">
+                    <strong>Research Foundation</strong>
+                    <span>Built on 21+ academic papers including work presented at NeurIPS 2025, SIGIR 2025, and ICLR</span>
+                </div>
+                <div class="tech-footer-sep"></div>
+                <div class="tech-footer-item">
+                    <strong>Training Infrastructure</strong>
+                    <span>Trained on NVIDIA H200 GPUs. Optimized for CUDA and PyTorch.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ARCHITECTURE ========== -->
+    <section class="section architecture-section" id="architecture">
+        <div class="arch-section-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Platform Architecture</span>
+                <h2 class="section-heading">Platform Architecture</h2>
+                <p class="section-sub">Five production AI systems running in a unified pipeline. Not a prototype — production infrastructure processing real workloads today.</p>
+            </div>
+
+            <!-- HERO CAPABILITY CARD: Behavioral Intelligence -->
+            <div class="arch-hero-card" id="archHero">
+                <div class="arch-live-badge"><span class="arch-live-dot"></span>LIVE IN PRODUCTION</div>
+                <div class="arch-hero-inner">
+                    <div class="arch-hero-body">
+                        <span class="arch-tech-label">SYNERISE ML · 8 Specialized Agents · Ray Compute</span>
+                        <h3 class="arch-hero-title">Real-Time Behavioral Intelligence</h3>
+                        <p class="arch-hero-desc">Every visitor action triggers a cascade of 8 parallel AI agents in under 100ms. Emotion detection reads sentiment from scroll patterns, click velocity, and session timing. Intent scoring predicts purchase probability. Abandonment risk fires personalized interventions — discount offers, exit-intent popups, cart recovery emails — all without human input. 847 at-risk customers identified and recovered in a single day.</p>
+                        <div class="arch-hero-metrics">
+                            <div class="arch-hero-metric">
+                                <span class="arch-mval" data-target="94.2" data-decimals="1">0</span><span class="arch-munit">%</span>
+                                <span class="arch-mlbl">Emotion Accuracy</span>
+                            </div>
+                            <div class="arch-hero-metric">
+                                <span class="arch-mval" data-target="383">0</span><span class="arch-munit">%</span>
+                                <span class="arch-mlbl">Conversion Lift</span>
+                            </div>
+                            <div class="arch-hero-metric">
+                                <span class="arch-mval" data-target="87">0</span><span class="arch-munit">ms</span>
+                                <span class="arch-mlbl">Intervention Speed</span>
+                            </div>
+                            <div class="arch-hero-metric">
+                                <span class="arch-mval" data-target="847">0</span><span class="arch-munit">+</span>
+                                <span class="arch-mlbl">Customers/Day Recovered</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arch-agent-visual" id="agentVisual">
+                        <div class="arch-agent-hub"><span>N</span></div>
+                        <div class="arch-agent-pulse-ring arch-agent-pulse-ring-1"></div>
+                        <div class="arch-agent-pulse-ring arch-agent-pulse-ring-2"></div>
+                        <div class="arch-agent-node" style="--i:0"><span class="arch-node-letter">E</span><div class="arch-node-lbl">Emotion</div></div>
+                        <div class="arch-agent-node" style="--i:1"><span class="arch-node-letter">I</span><div class="arch-node-lbl">Intent</div></div>
+                        <div class="arch-agent-node" style="--i:2"><span class="arch-node-letter">R</span><div class="arch-node-lbl">Risk</div></div>
+                        <div class="arch-agent-node" style="--i:3"><span class="arch-node-letter">C</span><div class="arch-node-lbl">Cart</div></div>
+                        <div class="arch-agent-node" style="--i:4"><span class="arch-node-letter">U</span><div class="arch-node-lbl">Upsell</div></div>
+                        <div class="arch-agent-node" style="--i:5"><span class="arch-node-letter">Ch</span><div class="arch-node-lbl">Churn</div></div>
+                        <div class="arch-agent-node" style="--i:6"><span class="arch-node-letter">F</span><div class="arch-node-lbl">Fraud</div></div>
+                        <div class="arch-agent-node" style="--i:7"><span class="arch-node-letter">S</span><div class="arch-node-lbl">Social</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4-CARD CAPABILITY GRID -->
+            <div class="arch-caps-grid">
+
+                <!-- Temporal Workflow Orchestration -->
+                <div class="arch-cap-card" data-i="0">
+                    <div class="arch-live-badge arch-live-sm"><span class="arch-live-dot"></span>LIVE</div>
+                    <span class="arch-tech-label">Temporal · Celery · Redis Queues</span>
+                    <h3 class="arch-cap-title">Durable Workflow Orchestration</h3>
+                    <p class="arch-cap-desc">Multi-day workflows that survive crashes and restarts without losing state. A single cart abandonment saga spans 14 days across 5 re-engagement touchpoints — email sequences, SMS, push — all coordinated automatically. Invoice lifecycles, subscription dunning campaigns, and returns processing run as fault-tolerant long-running processes with zero cron jobs.</p>
+                    <div class="arch-workflow-demo">
+                        <div class="wf-node wf-trigger"><span>Trigger</span></div>
+                        <div class="wf-connector"><div class="wf-flow"></div></div>
+                        <div class="wf-node"><span>Day 1</span></div>
+                        <div class="wf-connector"><div class="wf-flow"></div></div>
+                        <div class="wf-node"><span>Day 3</span></div>
+                        <div class="wf-connector"><div class="wf-flow"></div></div>
+                        <div class="wf-node"><span>Day 7</span></div>
+                        <div class="wf-connector"><div class="wf-flow"></div></div>
+                        <div class="wf-node wf-success"><span>Convert</span></div>
+                    </div>
+                </div>
+
+                <!-- RAG Pipeline -->
+                <div class="arch-cap-card" data-i="1">
+                    <div class="arch-live-badge arch-live-sm"><span class="arch-live-dot"></span>LIVE</div>
+                    <span class="arch-tech-label">Neo4j · Qdrant · PostgreSQL · Elasticsearch</span>
+                    <h3 class="arch-cap-title">13-Technique RAG Pipeline</h3>
+                    <p class="arch-cap-desc">HyDE generates hypothetical answers to expand the query before retrieval. GraphRAG traverses Neo4j relationship graphs to find connected context. CrossEncoder reranks all candidates by relevance. Semantic caching returns repeated queries in under 5ms. Five databases searched in parallel. Result: 0.94 relevance score at 210ms average response time.</p>
+                    <div class="arch-rag-steps">
+                        <div class="rag-node"><span>Query</span></div>
+                        <div class="rag-arrow">→</div>
+                        <div class="rag-node rag-active"><span>HyDE</span></div>
+                        <div class="rag-arrow">→</div>
+                        <div class="rag-node rag-active"><span>GraphRAG</span></div>
+                        <div class="rag-arrow">→</div>
+                        <div class="rag-node"><span>Rerank</span></div>
+                        <div class="rag-arrow">→</div>
+                        <div class="rag-node rag-result"><span>Answer</span></div>
+                    </div>
+                    <div class="arch-cap-stat-row">
+                        <span><strong>0.94</strong> relevance score</span>
+                        <span><strong>210ms</strong> avg response</span>
+                        <span><strong>5</strong> DBs in parallel</span>
+                    </div>
+                </div>
+
+                <!-- AI Model Routing -->
+                <div class="arch-cap-card" data-i="2">
+                    <div class="arch-live-badge arch-live-sm"><span class="arch-live-dot"></span>LIVE</div>
+                    <span class="arch-tech-label">Gemini 1.5 Pro · Groq LLaMA-3 · Sentence-BERT</span>
+                    <h3 class="arch-cap-title">Intelligent Multi-Model Routing</h3>
+                    <p class="arch-cap-desc">Every task is automatically routed to the optimal model. Deep reasoning and long documents go to Gemini 1.5 Pro (128K context). Speed-critical inference routes to Groq LLaMA-3 for sub-second responses. Semantic embeddings use Sentence-Transformers. Reranking uses CrossEncoder. You always get the best output at the minimum cost — automatically.</p>
+                    <div class="arch-model-stack">
+                        <div class="arch-model-row"><span class="arch-mchip arch-mchip-blue">Gemini 1.5 Pro</span><span class="arch-mchip-desc">Complex reasoning · 128K context</span></div>
+                        <div class="arch-model-row"><span class="arch-mchip arch-mchip-purple">Groq LLaMA-3</span><span class="arch-mchip-desc">Fast inference · &lt;500ms</span></div>
+                        <div class="arch-model-row"><span class="arch-mchip arch-mchip-teal">Sentence-BERT</span><span class="arch-mchip-desc">Semantic embeddings</span></div>
+                        <div class="arch-model-row"><span class="arch-mchip arch-mchip-grey">SYNERISE ML</span><span class="arch-mchip-desc">Behavioral predictions</span></div>
+                    </div>
+                </div>
+
+                <!-- Data Architecture -->
+                <div class="arch-cap-card" data-i="3">
+                    <div class="arch-live-badge arch-live-sm"><span class="arch-live-dot"></span>LIVE</div>
+                    <span class="arch-tech-label">Polyglot Persistence — 6 Specialized Databases</span>
+                    <h3 class="arch-cap-title">6-Database Architecture</h3>
+                    <p class="arch-cap-desc">Each data type gets its optimal store. Relational and vector data in PostgreSQL + pgvector. Product and user relationships in Neo4j graph. Semantic vectors in Qdrant. Full-text search in Elasticsearch. Sub-millisecond caching in Redis. Personalized recommendations from Gorse. All queried in parallel — the right engine for every query.</p>
+                    <div class="arch-db-grid-mini">
+                        <span class="arch-dbbadge">PostgreSQL + pgvector</span>
+                        <span class="arch-dbbadge arch-db-graph">Neo4j Graph</span>
+                        <span class="arch-dbbadge arch-db-vec">Qdrant Vectors</span>
+                        <span class="arch-dbbadge arch-db-cache">Redis Cache</span>
+                        <span class="arch-dbbadge">Elasticsearch</span>
+                        <span class="arch-dbbadge arch-db-rec">Gorse Recs.</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- INFRA FOOTER BAR -->
+            <div class="arch-infra-bar">
+                <div class="arch-infra-item">
+                    <div class="arch-infra-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                    <div><strong>FastAPI + WebSocket Gateway</strong><span>OAuth 2.0 / SSO · Rate Limiting · Real-time streaming</span></div>
+                </div>
+                <div class="arch-infra-sep"></div>
+                <div class="arch-infra-item">
+                    <div class="arch-infra-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0080FF" stroke-width="1.5"/><path d="M8 12l2 2 4-4" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                    <div><strong>Ray Distributed Compute</strong><span>Auto-scaling · GPU provisioning · 8-agent parallelism</span></div>
+                </div>
+                <div class="arch-infra-sep"></div>
+                <div class="arch-infra-item">
+                    <div class="arch-infra-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <div><strong>Prometheus + Grafana Monitoring</strong><span>24/7 alerting · CI/CD pipelines · 99.9% uptime target</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== ROI CALCULATOR ========== -->
+    <section class="section roi-section" id="roi">
+        <div class="gradient-edge gradient-top"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>ROI Calculator</span>
+                <h2 class="section-heading">What's Your AI Return?</h2>
+                <p class="section-sub">PhD-validated benchmarks from Forrester TEI, Klarna's IPO S-1, McKinsey, and Baymard Institute. Adjust the sliders — results update live.</p>
+            </div>
+
+            <!-- Scenario Toggle -->
+            <div class="roi-scenario-bar">
+                <button class="roi-scenario-btn" data-scenario="conservative">
+                    <span class="roi-scen-label">Conservative</span>
+                    <span class="roi-scen-sub">P10 benchmarks</span>
+                </button>
+                <button class="roi-scenario-btn roi-scen-active" data-scenario="median">
+                    <span class="roi-scen-label">Median</span>
+                    <span class="roi-scen-sub">P50 benchmarks</span>
+                </button>
+                <button class="roi-scenario-btn" data-scenario="optimistic">
+                    <span class="roi-scen-label">Optimistic</span>
+                    <span class="roi-scen-sub">P90 benchmarks</span>
+                </button>
+            </div>
+
+            <!-- Main Calculator Grid -->
+            <div class="roi-calc-grid">
+
+                <!-- ===== LEFT: Inputs ===== -->
+                <div class="roi-inputs-panel">
+                    <div class="roi-panel-hdr">
+                        <span class="roi-panel-title">Your Business Profile</span>
+                        <span class="roi-panel-sub">Adjust sliders &mdash; results update instantly</span>
+                    </div>
+
+                    <!-- Industry Selector -->
+                    <div class="roi-field-group">
+                        <label class="roi-field-lbl">Industry</label>
+                        <div class="roi-industry-row">
+                            <button class="roi-ind-btn roi-ind-active" data-ind="general">General</button>
+                            <button class="roi-ind-btn" data-ind="fashion">Fashion</button>
+                            <button class="roi-ind-btn" data-ind="electronics">Electronics</button>
+                            <button class="roi-ind-btn" data-ind="b2b">B2B</button>
+                            <button class="roi-ind-btn" data-ind="food">Food</button>
+                        </div>
+                    </div>
+
+                    <div class="roi-sliders-grid">
+                        <!-- GMV -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Annual Revenue (GMV)</label>
+                                <span class="roi-input-val" id="valGmv">&euro;10M</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slGmv" min="1" max="50" value="10" step="0.5">
+                            <div class="roi-range-labels"><span>&euro;1M</span><span>&euro;50M</span></div>
+                        </div>
+
+                        <!-- AOV -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Avg Order Value</label>
+                                <span class="roi-input-val" id="valAov">&euro;250</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slAov" min="30" max="500" value="250" step="5">
+                            <div class="roi-range-labels"><span>&euro;30</span><span>&euro;500</span></div>
+                        </div>
+
+                        <!-- Gross Margin -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Gross Margin</label>
+                                <span class="roi-input-val" id="valMargin">40%</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slMargin" min="10" max="70" value="40" step="1">
+                            <div class="roi-range-labels"><span>10%</span><span>70%</span></div>
+                        </div>
+
+                        <!-- Active Customers -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Active Customers</label>
+                                <span class="roi-input-val" id="valCust">20,000</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slCust" min="500" max="100000" value="20000" step="500">
+                            <div class="roi-range-labels"><span>500</span><span>100K</span></div>
+                        </div>
+
+                        <!-- Churn Rate -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Annual Churn Rate</label>
+                                <span class="roi-input-val" id="valChurn">25%</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slChurn" min="5" max="60" value="25" step="1">
+                            <div class="roi-range-labels"><span>5%</span><span>60%</span></div>
+                        </div>
+
+                        <!-- Cost per lost customer -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Cost per Lost Customer</label>
+                                <span class="roi-input-val" id="valChurnCost">&euro;1,200</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slChurnCost" min="100" max="5000" value="1200" step="50">
+                            <div class="roi-range-labels"><span>&euro;100</span><span>&euro;5K</span></div>
+                        </div>
+
+                        <!-- Monthly Tickets -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Monthly Support Tickets</label>
+                                <span class="roi-input-val" id="valTickets">500</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slTickets" min="50" max="10000" value="500" step="50">
+                            <div class="roi-range-labels"><span>50</span><span>10,000</span></div>
+                        </div>
+
+                        <!-- Cost per Ticket -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Cost per Support Ticket</label>
+                                <span class="roi-input-val" id="valTicketCost">&euro;8</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slTicketCost" min="2" max="50" value="8" step="1">
+                            <div class="roi-range-labels"><span>&euro;2</span><span>&euro;50</span></div>
+                        </div>
+
+                        <!-- Knowledge Workers -->
+                        <div class="roi-input-group">
+                            <div class="roi-input-hdr">
+                                <label class="roi-input-lbl">Knowledge Workers</label>
+                                <span class="roi-input-val" id="valKW">30</span>
+                            </div>
+                            <input type="range" class="roi-slider" id="slKW" min="5" max="500" value="30" step="5">
+                            <div class="roi-range-labels"><span>5</span><span>500</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== RIGHT: Results ===== -->
+                <div class="roi-results-panel">
+
+                    <!-- Hero metric -->
+                    <div class="roi-hero-result">
+                        <div class="roi-hero-label">Estimated Annual Benefit</div>
+                        <div class="roi-hero-val" id="roiTotalBenefit">&euro;0</div>
+                        <div class="roi-hero-note">Non-overlapping, research-validated estimate</div>
+                    </div>
+
+                    <!-- 3 KPIs -->
+                    <div class="roi-kpis-row">
+                        <div class="roi-kpi-card">
+                            <div class="roi-kpi-val" id="roiPct">0%</div>
+                            <div class="roi-kpi-lbl">Year 1 ROI</div>
+                        </div>
+                        <div class="roi-kpi-card roi-kpi-divider">
+                            <div class="roi-kpi-val" id="roiPayback">—</div>
+                            <div class="roi-kpi-lbl">Payback Period</div>
+                        </div>
+                        <div class="roi-kpi-card">
+                            <div class="roi-kpi-val" id="roi3yr">&euro;0</div>
+                            <div class="roi-kpi-lbl">3-Year Net Value</div>
+                        </div>
+                    </div>
+
+                    <!-- Capability breakdown bars -->
+                    <div class="roi-breakdown-panel">
+                        <div class="roi-bk-title">Benefit by Capability</div>
+                        <div class="roi-bk-list">
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Cart Recovery</span>
+                                    <span class="roi-bar-val" id="bCart">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-blue" id="fCart"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Behavioral AI</span>
+                                    <span class="roi-bar-val" id="bBehavior">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-purple" id="fBehavior"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Churn Prediction</span>
+                                    <span class="roi-bar-val" id="bChurn">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-blue" id="fChurn"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Recommendations</span>
+                                    <span class="roi-bar-val" id="bRec">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-teal" id="fRec"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">AI Support</span>
+                                    <span class="roi-bar-val" id="bSupport">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-purple" id="fSupport"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Returns Reduction</span>
+                                    <span class="roi-bar-val" id="bReturns">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-teal" id="fReturns"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">Workflow Automation</span>
+                                    <span class="roi-bar-val" id="bWorkflow">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-blue" id="fWorkflow"></div></div>
+                            </div>
+                            <div class="roi-bar-row">
+                                <div class="roi-bar-meta">
+                                    <span class="roi-bar-cap">RAG Knowledge Base</span>
+                                    <span class="roi-bar-val" id="bRag">&euro;0</span>
+                                </div>
+                                <div class="roi-bar-track"><div class="roi-bar-fill roi-bar-purple" id="fRag"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <a href="#contact" class="btn-primary btn-block roi-audit-btn">Request a Demo <span class="btn-arrow">&rarr;</span></a>
+                </div>
+            </div>
+
+            <!-- Research footnote -->
+            <div class="roi-footnote">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;margin-top:2px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/><path d="M9 12l2 2 4-4" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Research sources: Baymard Institute cart recovery meta-analysis (N=50+ studies, 2026); Forrester TEI for Bloomreach (251% 3-yr ROI, 2024); Klarna IPO S-1 audited filing ($39M support savings, 2024); McKinsey &ldquo;Next in Personalization&rdquo; (10&ndash;15% revenue lift); Kumar &amp; Hosanagar, <em>Information Systems Research</em> (2018), net 11% sales uplift from recommendations; NRF returns data (16.9% avg rate, 2024). Conservative = P10 benchmarks; Median = P50; Optimistic = P90. Behavioral AI benefit includes 40% overlap discount with cart recovery. Actual results depend on implementation quality and business context.</span>
+            </div>
+        </div>
+        <div class="gradient-edge gradient-bottom"></div>
+    </section>
+
+    <!-- ========== TICKER ========== -->
+    <div class="ticker-section">
+        <div class="ticker-track">
+            <span class="ticker-highlight">Unified AI Platform</span><span class="ticker-dot"></span>
+            <span>Behavioral Intelligence</span><span class="ticker-dot"></span>
+            <span>Workflow Orchestration</span><span class="ticker-dot"></span>
+            <span>RAG Pipelines</span><span class="ticker-dot"></span>
+            <span>7-Tower ML Ensemble</span><span class="ticker-dot"></span>
+            <span class="ticker-highlight">Purpose-Built for E-Commerce</span><span class="ticker-dot"></span>
+            <span>Conversational AI</span><span class="ticker-dot"></span>
+            <span>Real-Time Personalization</span><span class="ticker-dot"></span>
+            <span>Cloud-Native Deployment</span><span class="ticker-dot"></span>
+            <span class="ticker-highlight">One Platform. Zero Silos.</span><span class="ticker-dot"></span>
+            <!-- duplicate for seamless loop -->
+            <span class="ticker-highlight">Unified AI Platform</span><span class="ticker-dot"></span>
+            <span>Behavioral Intelligence</span><span class="ticker-dot"></span>
+            <span>Workflow Orchestration</span><span class="ticker-dot"></span>
+            <span>RAG Pipelines</span><span class="ticker-dot"></span>
+            <span>7-Tower ML Ensemble</span><span class="ticker-dot"></span>
+            <span class="ticker-highlight">Purpose-Built for E-Commerce</span><span class="ticker-dot"></span>
+            <span>Conversational AI</span><span class="ticker-dot"></span>
+            <span>Real-Time Personalization</span><span class="ticker-dot"></span>
+            <span>Cloud-Native Deployment</span><span class="ticker-dot"></span>
+            <span class="ticker-highlight">One Platform. Zero Silos.</span><span class="ticker-dot"></span>
+        </div>
+    </div>
+
+    <!-- ========== PRICING ========== -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Plans</span>
+                <h2 class="section-heading">Platform Plans</h2>
+                <p class="section-sub">Simple, predictable pricing. Every plan includes onboarding, training, and a 30-day free trial.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card">
+                    <div class="pricing-card-top">
+                        <span class="pricing-label">Starter</span>
+                        <h3>Starter</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">&euro;</span>
+                        <span class="price-value">500</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <p class="pricing-desc">For brands getting started with AI-powered e-commerce intelligence.</p>
+                    <div class="pricing-guarantee">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#00CC88" stroke-width="1.5"/><path d="M9 12l2 2 4-4" stroke="#00CC88" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        30-Day Free Trial
+                    </div>
+                    <ul class="pricing-list">
+                        <li><span class="check-icon"></span>Core behavioral intelligence engine</li>
+                        <li><span class="check-icon"></span>Cart recovery automation</li>
+                        <li><span class="check-icon"></span>Basic RAG product assistant</li>
+                        <li><span class="check-icon"></span>Up to 50,000 monthly active users</li>
+                        <li><span class="check-icon"></span>Standard API access</li>
+                        <li><span class="check-icon"></span>Email support</li>
+                        <li><span class="check-icon"></span>Grafana monitoring dashboard</li>
+                    </ul>
+                    <a href="#contact" class="btn-outline btn-block">Get Started</a>
+                </div>
+                <!-- Growth -->
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-card-top">
+                        <span class="pricing-label">Growth</span>
+                        <h3>Growth</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">&euro;</span>
+                        <span class="price-value">2,000</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <p class="pricing-desc">For scaling brands that need the full platform with advanced personalization.</p>
+                    <ul class="pricing-list">
+                        <li><span class="check-icon"></span>Everything in Starter</li>
+                        <li><span class="check-icon"></span>Full 7-tower ML ensemble</li>
+                        <li><span class="check-icon"></span>Advanced churn prediction</li>
+                        <li><span class="check-icon"></span>Dynamic pricing engine</li>
+                        <li><span class="check-icon"></span>Workflow orchestration (Temporal)</li>
+                        <li><span class="check-icon"></span>Up to 500,000 monthly active users</li>
+                        <li><span class="check-icon"></span>Priority support</li>
+                        <li><span class="check-icon"></span>Custom model fine-tuning</li>
+                    </ul>
+                    <div class="pricing-guarantee">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#00CC88" stroke-width="1.5"/><path d="M9 12l2 2 4-4" stroke="#00CC88" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        30-Day Free Trial
+                    </div>
+                    <a href="#contact" class="btn-primary btn-block">Request a Demo <span class="btn-arrow">&rarr;</span></a>
+                </div>
+                <!-- Enterprise -->
+                <div class="pricing-card">
+                    <div class="pricing-card-top">
+                        <span class="pricing-label">Enterprise</span>
+                        <h3>Enterprise</h3>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-value" style="font-size:42px">Custom</span>
+                    </div>
+                    <p class="pricing-desc">For large-scale e-commerce operations with complex requirements.</p>
+                    <ul class="pricing-list">
+                        <li><span class="check-icon"></span>Everything in Growth</li>
+                        <li><span class="check-icon"></span>Unlimited monthly active users</li>
+                        <li><span class="check-icon"></span>Dedicated infrastructure</li>
+                        <li><span class="check-icon"></span>Custom model training</li>
+                        <li><span class="check-icon"></span>SLA guarantees</li>
+                        <li><span class="check-icon"></span>On-premise or private cloud deployment</li>
+                        <li><span class="check-icon"></span>Dedicated success manager</li>
+                    </ul>
+                    <a href="#contact" class="btn-outline btn-block">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROCESS ========== -->
+    <section class="section process-section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>How It Works</span>
+                <h2 class="section-heading">How It Works</h2>
+                <p class="section-sub">From signup to live deployment in weeks, not months.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-num">01</div>
+                    <span class="process-timeline">Week 1</span>
+                    <h3>Connect Your Data</h3>
+                    <p>Connect your e-commerce platform, CRM, and analytics tools through pre-built integrations or API. Our onboarding team configures the data pipeline for your specific catalog and customer base.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">02</div>
+                    <span class="process-timeline">Weeks 2–4</span>
+                    <h3>Platform Configuration</h3>
+                    <p>The ML ensemble trains on your historical data — purchase patterns, browse behavior, customer segments. Models are calibrated to your specific vertical and business metrics.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-num">03</div>
+                    <span class="process-timeline">Week 5+</span>
+                    <h3>Go Live &amp; Optimize</h3>
+                    <p>Deploy behavioral intelligence, cart recovery, and personalization across your customer touchpoints. The platform continuously learns and improves from real-time signals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHAT YOU GET ========== -->
+    <section class="section deliverables-section" id="deliverables">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Included</span>
+                <h2 class="section-heading">What's Included</h2>
+                <p class="section-sub">Every plan includes everything you need for production AI.</p>
+            </div>
+            <div class="deliverables-grid">
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#0080FF" stroke-width="1.5"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>Full API Documentation</h4>
+                    <p>Complete API reference, webhook specs, and SDK guides for seamless integration.</p>
+                </div>
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#0080FF" stroke-width="1.5"/><path d="M3 9h18M9 21V9" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Monitoring Dashboard</h4>
+                    <p>Grafana dashboards with real-time metrics, alerting, and performance tracking.</p>
+                </div>
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="#0080FF" stroke-width="1.5"/><circle cx="9" cy="7" r="4" stroke="#0080FF" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Onboarding &amp; Training</h4>
+                    <p>Hands-on onboarding sessions for your team with ongoing training resources.</p>
+                </div>
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Security &amp; Compliance</h4>
+                    <p>Encryption at rest and in transit, audit logging, and GDPR compliance built in.</p>
+                </div>
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#0080FF" stroke-width="1.5"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Ongoing Platform Updates</h4>
+                    <p>Continuous model improvements, new features, and performance optimizations.</p>
+                </div>
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0080FF" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>Dedicated Support</h4>
+                    <p>Priority support channel with SLA response times on all plans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="section cta-section">
+        <div class="cta-bg">
+            <div class="cta-glow"></div>
+        </div>
+        <div class="container cta-content">
+            <h2 class="cta-heading">Ready to Turn Your E-Commerce Data Into<br><span class="gradient-text">Revenue?</span></h2>
+            <p class="cta-sub">See how Nexus Automate's AI platform can drive personalization, reduce churn, and recover lost revenue for your brand.</p>
+            <div class="hero-buttons" style="margin-top:8px">
+                <a href="#contact" class="btn-primary btn-large">Request a Demo <span class="btn-arrow">&rarr;</span></a>
+                <a href="#demo" class="btn-outline btn-large">Explore the Technology</a>
+            </div>
+            <p class="cta-trust-note">Free demo &middot; No commitment &middot; 30-day free trial on all plans</p>
+        </div>
+    </section>
+
+    <!-- ========== COMPARISON ========== -->
+    <section class="section comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Comparison</span>
+                <h2 class="section-heading">Why Nexus Automate</h2>
+            </div>
+            <div class="comparison-table comparison-table-4col">
+                <div class="comp-col comp-col-old">
+                    <div class="comp-header">Point Solutions</div>
+                    <div class="comp-row-label">Architecture</div>
+                    <div class="comp-item comp-neg">Separate tools, fragmented data</div>
+                    <div class="comp-row-label">Time to Value</div>
+                    <div class="comp-item comp-neg">3-6 months per tool</div>
+                    <div class="comp-row-label">AI Capability</div>
+                    <div class="comp-item comp-neg">Single-function, no shared learning</div>
+                    <div class="comp-row-label">Integration</div>
+                    <div class="comp-item comp-neg">Manual, brittle connections</div>
+                    <div class="comp-row-label">Scalability</div>
+                    <div class="comp-item comp-neg">Breaks at scale</div>
+                    <div class="comp-row-label">ROI Timeline</div>
+                    <div class="comp-item comp-neg">Uncertain, siloed metrics</div>
+                </div>
+                <div class="comp-col comp-col-old">
+                    <div class="comp-header">Build In-House</div>
+                    <div class="comp-row-label">Architecture</div>
+                    <div class="comp-item comp-neutral">Custom but resource-heavy</div>
+                    <div class="comp-row-label">Time to Value</div>
+                    <div class="comp-item comp-neg">12-18 months to production</div>
+                    <div class="comp-row-label">AI Capability</div>
+                    <div class="comp-item comp-neutral">Depends on team expertise</div>
+                    <div class="comp-row-label">Integration</div>
+                    <div class="comp-item comp-neg">&euro;500K+/yr team cost</div>
+                    <div class="comp-row-label">Scalability</div>
+                    <div class="comp-item comp-neutral">Possible with more hires</div>
+                    <div class="comp-row-label">ROI Timeline</div>
+                    <div class="comp-item comp-neg">12-18 months</div>
+                </div>
+                <div class="comp-col comp-col-old">
+                    <div class="comp-header">Generic AI Platforms</div>
+                    <div class="comp-row-label">Architecture</div>
+                    <div class="comp-item comp-neutral">Horizontal, not e-commerce optimized</div>
+                    <div class="comp-row-label">Time to Value</div>
+                    <div class="comp-item comp-neg">3-9 months customization</div>
+                    <div class="comp-row-label">AI Capability</div>
+                    <div class="comp-item comp-neutral">Broad but generic</div>
+                    <div class="comp-row-label">Integration</div>
+                    <div class="comp-item comp-neutral">API-first but requires config</div>
+                    <div class="comp-row-label">Scalability</div>
+                    <div class="comp-item comp-pos">Enterprise-grade</div>
+                    <div class="comp-row-label">ROI Timeline</div>
+                    <div class="comp-item comp-neg">6-12 months</div>
+                </div>
+                <div class="comp-col comp-col-new">
+                    <div class="comp-header comp-header-highlight">Nexus Automate</div>
+                    <div class="comp-row-label">Architecture</div>
+                    <div class="comp-item comp-pos">Unified platform, shared intelligence</div>
+                    <div class="comp-row-label">Time to Value</div>
+                    <div class="comp-item comp-pos">30 days to production</div>
+                    <div class="comp-row-label">AI Capability</div>
+                    <div class="comp-item comp-pos">7-tower ML ensemble, e-commerce native</div>
+                    <div class="comp-row-label">Integration</div>
+                    <div class="comp-item comp-pos">Pre-built connectors + full API</div>
+                    <div class="comp-row-label">Scalability</div>
+                    <div class="comp-item comp-pos">Auto-scaling infrastructure</div>
+                    <div class="comp-row-label">ROI Timeline</div>
+                    <div class="comp-item comp-pos">Positive ROI in 60-90 days</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CASE STUDY ========== -->
+    <section class="section case-study-section" id="case-study">
+        <div class="gradient-edge gradient-top"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>Case Study</span>
+                <h2 class="section-heading">110 Years of Craft.<br>Powered by Next-Generation AI.</h2>
+                <p class="section-sub">Nexus Automate's first platform deployment: 1.5 years of development, 8 AI systems, built for a heritage European bootmaker with 110+ years of history.</p>
+            </div>
+
+            <!-- Brand card -->
+            <div class="cs-brand-card">
+                <div class="cs-brand-left">
+                    <div class="cs-brand-monogram">SB</div>
+                    <div class="cs-brand-meta">
+                        <span class="cs-brand-name">Sendra Boots</span>
+                        <span class="cs-brand-origin">Est. 1913 &middot; Almansa, Spain &middot; 4th Generation Family Business</span>
+                        <div class="cs-brand-tags">
+                            <span>110+ Years of Heritage</span>
+                            <span>Fashion &amp; Footwear</span>
+                            <span>Europe &middot; Americas &middot; Asia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cs-brand-right">
+                    <p>Founded in 1913 by Andrés Sendra in Almansa, Spain, Sendra Boots has spent over a century perfecting the art of handcrafted leather footwear. Four generations of family leadership. 170+ master craftspeople. Each pair of boots passes through 250 individual manufacturing operations using traditional Goodyear welt construction — a standard of quality that has earned Sendra distribution across Europe, Russia, the Americas, and Asia. This is not just a brand — it is one of Spain's great industrial and cultural institutions.</p>
+                </div>
+            </div>
+
+            <!-- Project stats -->
+            <div class="cs-stats-row">
+                <div class="cs-stat-card">
+                    <span class="cs-stat-val">1913</span>
+                    <span class="cs-stat-unit">Founded</span>
+                    <span class="cs-stat-lbl">Over 110 Years of Legacy</span>
+                </div>
+                <div class="cs-stat-divider"></div>
+                <div class="cs-stat-card">
+                    <span class="cs-stat-val">3,000<sup>+</sup></span>
+                    <span class="cs-stat-unit">Hours</span>
+                    <span class="cs-stat-lbl">Engineering &amp; Development</span>
+                </div>
+                <div class="cs-stat-divider"></div>
+                <div class="cs-stat-card">
+                    <span class="cs-stat-val">1.5</span>
+                    <span class="cs-stat-unit">Years</span>
+                    <span class="cs-stat-lbl">Deep Partnership</span>
+                </div>
+                <div class="cs-stat-divider"></div>
+                <div class="cs-stat-card">
+                    <span class="cs-stat-val">8</span>
+                    <span class="cs-stat-unit">AI Systems</span>
+                    <span class="cs-stat-lbl">Built Across Full Stack</span>
+                </div>
+            </div>
+
+            <!-- What we built -->
+            <div class="cs-modules-title">Platform Modules Deployed</div>
+            <div class="cs-modules-grid">
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>AI Recommendation Engine</h4>
+                    <p>Gorse-powered collaborative filtering with real-time behavioral signals, cross-sell intelligence, and personalised product discovery across the full catalog.</p>
+                </div>
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="#0080FF" stroke-width="1.5"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>RAG Product Assistant</h4>
+                    <p>GraphRAG pipeline combining pgvector semantic search, Neo4j knowledge graph traversal, and CrossEncoder reranking — answering complex product queries with precision.</p>
+                </div>
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" stroke="#0080FF" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" rx="1" stroke="#0080FF" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" rx="1" stroke="#0080FF" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Multi-Model Orchestration</h4>
+                    <p>Intelligent routing across Google Gemini and Groq with automatic fallback, load balancing, and model-specific prompt optimisation for each use case.</p>
+                </div>
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Workflow Automation</h4>
+                    <p>Temporal-orchestrated pipelines managing cart recovery sequences, post-purchase flows, inventory alerts, and operational workflows — all durable and fault-tolerant.</p>
+                </div>
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Behavioural Intelligence</h4>
+                    <p>Real-time event stream processing capturing browse patterns, purchase intent, and affinity signals — feeding a live personalisation layer across every customer touchpoint.</p>
+                </div>
+                <div class="cs-module-card">
+                    <div class="cs-module-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0080FF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h4>Production Infrastructure</h4>
+                    <p>FastAPI microservices on Ray distributed compute, with Prometheus metrics and Grafana dashboards providing full observability across every AI model and pipeline.</p>
+                </div>
+            </div>
+
+            <!-- Testimonials from Sendra -->
+            <div class="cs-testimonials">
+                <div class="cs-testimonial-card">
+                    <div class="cs-quote-mark">&ldquo;</div>
+                    <p class="cs-testimonial-text">The technical depth of what Nexus Automate has architected is genuinely exceptional — and I say that as someone who has worked in technology for a long time. Having reviewed the codebase extensively — the RAG pipeline combining vector search, graph traversal, and semantic caching, the multi-agent orchestration layer, the distributed inference infrastructure — this is engineering at a level you simply don't encounter often. They approached every component with rigour: CrossEncoder reranking, fault-tolerant Temporal workflows, full Prometheus observability across every model and pipeline. After 1.5 years working closely with this team, what strikes me most isn't just the sophistication of any single system — it's the coherence of the whole architecture. Every piece is designed to work together intelligently. That's rare, and it takes a team of exceptional calibre to pull it off. Nexus Automate is exactly that.</p>
+                    <div class="cs-testimonial-author">
+                        <div class="cs-author-avatar">JB</div>
+                        <div class="cs-author-info">
+                            <strong>Javier Biosca</strong>
+                            <span>Technical Lead, Sendra Boots</span>
+                        </div>
+                        <div class="cs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    </div>
+                </div>
+                <div class="cs-testimonial-card">
+                    <div class="cs-quote-mark">&ldquo;</div>
+                    <p class="cs-testimonial-text">Working with Nexus Automate over the past year and a half has been unlike any technology engagement we've experienced before. When we decided to invest seriously in AI, we were not looking for a vendor. They took the time to truly understand Sendra — not just as an e-commerce business, but as a brand with generations of heritage, with nuance, with a catalog that demands real expertise to navigate. What they've built reflects that understanding completely. The AI assistant they've developed demonstrates a grasp of our products — the materials, the craftsmanship, the heritage behind each line — that I find remarkable. They've brought the same level of care and precision to this project that we put into every pair of boots we make. They approached this project the way we approach bootmaking: with patience, precision, and the same pride in craft that defines everything we make.</p>
+                    <div class="cs-testimonial-author">
+                        <div class="cs-author-avatar">AS</div>
+                        <div class="cs-author-info">
+                            <strong>Alejandra Sendra</strong>
+                            <span>Administrator, Sendra Boots</span>
+                        </div>
+                        <div class="cs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="gradient-edge gradient-bottom"></div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="highlight-tag"><span class="tag-dot"></span>FAQ</span>
+                <h2 class="section-heading">Frequently Asked Questions</h2>
+                <p class="section-sub">Have questions? We've got answers.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">How does onboarding work?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Onboarding includes data integration setup, platform configuration for your specific catalog and customer base, ML model training on your historical data, production deployment, and team training. Typical onboarding takes 4-6 weeks depending on the complexity of your e-commerce stack.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What's included in the monthly subscription?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Your subscription includes the full platform with all active modules, 24/7 monitoring and alerting, continuous model optimization, security updates, new feature releases, and dedicated support. Infrastructure costs are included up to your plan's usage tier.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How quickly can I go live?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Most brands are live within 4-6 weeks. This includes data integration, model training on your historical data, and production deployment. The platform starts generating insights from day one of data ingestion.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What technologies power the platform?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>The platform is built on FastAPI, Temporal (workflow orchestration), Ray (distributed compute), Google Gemini &amp; Groq (LLMs), PostgreSQL with pgvector, Redis, Neo4j, Elasticsearch, Qdrant, Gorse (recommendations), Prometheus &amp; Grafana (monitoring), and Docker. Trained on NVIDIA H200 GPUs and optimized for CUDA and PyTorch.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do I need technical expertise to use the platform?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Not at all. The platform handles the technical complexity. You bring the business goals and domain expertise, and the platform translates that into production AI. Full documentation and onboarding training are included with every plan.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Can I scale up or change my plan later?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Absolutely. The platform is built to scale. You can upgrade to a higher tier, add new modules, or expand infrastructure at any time. No long-term contracts — upgrade or downgrade monthly.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What happens during a demo?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>We walk you through the platform using your specific e-commerce vertical as context — showing how the behavioral intelligence engine, recommendation system, and workflow automation work with your catalog and customer base. We also share projected ROI benchmarks from comparable deployments.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What's the free trial?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Every plan includes a 30-day free trial. Experience the full platform with your own data and see real results before committing. No credit card required to start.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How is this different from building in-house?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Building a comparable AI system in-house requires a team of ML engineers, data engineers, and DevOps specialists — typically &euro;500K+/year in personnel costs and 12-18 months to reach production parity. Nexus Automate packages the equivalent of a 10-person AI team's output into a deployable platform, with continuous improvements included.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you support international deployments?<span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><p>Yes — the platform supports global deployments. Infrastructure can be provisioned in any major cloud region worldwide, with multi-language and multi-currency support built into the personalization engine.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT CTA ========== -->
+    <section class="section contact-cta-section" id="contact">
+        <div class="container">
+            <div class="contact-cta-grid">
+                <div class="contact-cta-left">
+                    <span class="highlight-tag"><span class="tag-dot"></span>Get In Touch</span>
+                    <h2 class="section-heading">See Nexus Automate in Action</h2>
+                    <p>Request a demo and we'll show you how the platform drives revenue for e-commerce brands like yours. We respond within 24 hours.</p>
+                    <div class="contact-info-items">
+                        <div class="contact-info-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="#0080FF" stroke-width="1.5"/><path d="M2 7l10 7 10-7" stroke="#0080FF" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            <span>anshika@nexus-automate.com</span>
+                        </div>
+                        <div class="contact-info-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#0080FF" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="#0080FF" stroke-width="1.5"/></svg>
+                            <span>Europe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group"><label>Name</label><input type="text" placeholder="Your name" required></div>
+                            <div class="form-group"><label>Email</label><input type="email" placeholder="you@company.com" required></div>
+                        </div>
+                        <div class="form-group"><label>Company</label><input type="text" placeholder="Your company"></div>
+                        <div class="form-group">
+                            <label>Interest</label>
+                            <select>
+                                <option value="">What are you interested in?</option>
+                                <option>Full Platform Demo</option>
+                                <option>Behavioral Intelligence &amp; Personalization</option>
+                                <option>Cart Recovery &amp; Churn Prevention</option>
+                                <option>Product Discovery &amp; Recommendations</option>
+                                <option>Workflow Automation</option>
+                                <option>Enterprise Deployment</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label>Message</label><textarea rows="4" placeholder="Tell us about your project..."></textarea></div>
+                        <button type="submit" class="btn-primary btn-block">Send Message <span class="btn-arrow">&rarr;</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo"><div class="logo-mark">N</div><span>Nexus Automate</span></a>
+                    <p>The AI platform for e-commerce intelligence. Personalization, churn prevention, cart recovery, and workflow automation — unified in one system.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="#services">Behavioral Intelligence</a>
+                    <a href="#services">Personalization Engine</a>
+                    <a href="#services">Workflow Orchestration</a>
+                    <a href="#services">Product Discovery</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#about">About</a>
+                    <a href="#roi">ROI Calculator</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Imprint</a>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+                <div class="newsletter-text">
+                    <h4>Get AI automation insights</h4>
+                    <p>Weekly tips on leveraging AI to grow your business. No spam, unsubscribe anytime.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="you@company.com" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Nexus Automate. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                    <a href="#" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
